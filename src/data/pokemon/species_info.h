@@ -1388,11 +1388,11 @@ const struct SpeciesInfo gSpeciesInfo[] =
 
     [SPECIES_PARAS] =
     {
-        .baseHP        = 35,
+        .baseHP        = 45,
         .baseAttack    = 70,
         .baseDefense   = 55,
         .baseSpeed     = 25,
-        .baseSpAttack  = 45,
+        .baseSpAttack  = 55,
         .baseSpDefense = 55,
         .types = {TYPE_BUG, TYPE_GRASS},
         .catchRate = 190,
@@ -1418,11 +1418,11 @@ const struct SpeciesInfo gSpeciesInfo[] =
 
     [SPECIES_PARASECT] =
     {
-        .baseHP        = 70,
+        .baseHP        = 80,
         .baseAttack    = 95,
-        .baseDefense   = 80,
+        .baseDefense   = 85,
         .baseSpeed     = 30,
-        .baseSpAttack  = 80,
+        .baseSpAttack  = 85,
         .baseSpDefense = 80,
         .types = {TYPE_BUG, TYPE_GRASS},
         .catchRate = 75,
